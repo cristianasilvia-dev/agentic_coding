@@ -1,0 +1,8 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="360" fill="#0D1117"/>
+  <circle cx="1040" cy="90" r="130" fill="#238636" opacity="0.25"/>
+  <circle cx="160" cy="280" r="110" fill="#58A6FF" opacity="0.18"/>
+  <text x="80" y="135" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">GitHub Copilot for Developers</text>
+  <text x="80" y="205" fill="#58A6FF" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="600">Zero to Agentic Coding</text>
+  <text x="80" y="270" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="24">Study Guide • Prompt Engineering • Agents • MCP • Security</text>
+</svg>
